@@ -36,7 +36,7 @@ const getBookingAvailability = async (req, res) => {
             startTime,
             endTime,
         } = req.query;
-        const { availiableSeatIds = [] } = getAvailiableSeats({
+        const { availiableSeatIds = [] } = await getAvailiableSeats({
             venueId,
             startTime,
             endTime,
